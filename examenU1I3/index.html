@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container text-center">
+        <h2>Buscar noticias</h2>
+    </div>
+    <div class="container">
+        <form id="form">
+            <div class="row g-3 align-items-center">
+                <div class="col-auto">
+                    <label for="inputQ" class="col-form-label">Texto de busqueda</label>
+                </div>
+                <div class="col-auto">
+                    <input type="text" id="inputQ" class="form-control">
+                </div>
+                <div class="col-auto">
+                    <label for="inputFrom" class="col-form-label">Fecha inicio</label>
+                </div>
+                <div class="col-auto">
+                    <input type="date" id="inputFrom" class="form-control">
+                </div>
+                <div class="col-auto">
+                    <label for="inputTo" class="col-form-label">Fecha fin</label>
+                </div>
+                <div class="col-auto">
+                    <input type="date" id="inputTo" class="form-control">
+                </div>
+                <div class="col-auto">
+                    <button type="submit" id="btnBuscar" class="btn btn-primary">Buscar</button>
+                </div>
+            </div>
+        </form>
+    </div>
+    <div class="container">
+        <div class="row" id="content"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
